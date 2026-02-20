@@ -9,5 +9,5 @@ import { twMerge } from 'tailwind-merge';
  * but keeping the signature standard.
  */
 export function cn(...inputs: ClassValue[]) {
-    return clsx(inputs);
+    return twMerge(clsx(inputs));
 }

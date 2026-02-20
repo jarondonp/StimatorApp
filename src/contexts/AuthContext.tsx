@@ -82,6 +82,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         try {
             localStorage.removeItem('stimator_mock_session');
             await signOut(auth);
+            setUser(null);
         } catch (error) {
             console.error("Error signing out:", error);
             throw error;
